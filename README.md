@@ -7,7 +7,7 @@ Thomas Pan<sup>1</sup>, Jake Y. Chen<sup>2</sup>
 <sup>1</sup>Alpha Mind Club, LLC, Birmingham, AL, USA
 <sup>2</sup>Department of Biomedical Informatics and Data Science, University of Alabama at Birmingham, Birmingham, AL, USA
 
-> **IEEE IRI 2026** | [Citation](#citation)
+> **IEEE IRI 2026** | [Paper](https://doi.org/10.1109/IRI69576.2026.00109) | [Citation](#citation)
 
 ---
 
@@ -224,10 +224,11 @@ If you use PLEAS in your research, please cite:
 @inproceedings{pan2026pleas,
   title     = {Scientific {AI} Agents Must Learn and Share},
   author    = {Pan, Thomas and Chen, Jake Y.},
-  booktitle = {Proceedings of the IEEE International Conference on
-               Information Reuse and Integration (IRI)},
+  booktitle = {2026 IEEE International Conference on Information Reuse
+               and Integration for Data Science (IRI)},
+  pages     = {557--562},
   year      = {2026},
-  note      = {To appear}
+  doi       = {10.1109/IRI69576.2026.00109}
 }
 ```
 

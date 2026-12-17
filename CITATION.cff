@@ -27,5 +27,11 @@ preferred-citation:
       given-names: Thomas
     - family-names: Chen
       given-names: "Jake Y."
-  collection-title: "Proceedings of the IEEE International Conference on Information Reuse and Integration (IRI)"
+  collection-title: "2026 IEEE International Conference on Information Reuse and Integration for Data Science (IRI)"
+  publisher:
+    name: IEEE
+  start: 557
+  end: 562
   year: 2026
+  doi: 10.1109/IRI69576.2026.00109
+  url: "https://ieeexplore.ieee.org/document/11676745/"
